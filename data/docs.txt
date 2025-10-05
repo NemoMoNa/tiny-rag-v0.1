@@ -1,0 +1,7 @@
+LoRAは低ランク行列で大規模モデルの微調整コストを下げる手法。
+RAGは外部知識を検索してプロンプトに追加する生成パターン。
+BLEUやBERTScoreは生成品質の自動評価指標。
+ChatTemplateは会話形式をトークナイザに適合させるためのテンプレ。
+FAISSはベクトル近傍検索ライブラリで高速に検索できる。
+TinyLlama-1.1B-Chatは軽量な指示追従モデル。
+MPSはApple SiliconのMetalバックエンド、PyTorchで使える。

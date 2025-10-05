@@ -1,0 +1,6 @@
+transformers
+accelerate
+bitsandbytes
+faiss-cpu
+sentence-transformers
+datasets
